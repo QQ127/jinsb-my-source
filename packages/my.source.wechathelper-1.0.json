@@ -1,0 +1,60 @@
+{
+ "id": "my.source.wechathelper",
+ "name": "微信助手（我的版）",
+ "version": "1.0",
+ "author": "QQ127",
+ "description": "给微信注入的自用小插件：液态玻璃、语音转文字、搜索网络表情、快捷发送图片/表情（功能正在逐项实现）。",
+ "section": "Apps",
+ "app": "com.tencent.xin",
+ "prefs": [
+  {
+   "kind": "note",
+   "title": "这是微信（com.tencent.xin）的注入插件，仿照汉化助手/微信助手的功能自己写。"
+  },
+  {
+   "key": "enabled",
+   "title": "总开关",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "kind": "note",
+   "title": "下面每项开关对应一个功能，实现后可以在微信里实时开关。"
+  },
+  {
+   "key": "glass",
+   "title": "启用液态玻璃",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "key": "voicetotext",
+   "title": "语音自动转文字",
+   "kind": "switch",
+   "default": false
+  },
+  {
+   "key": "searchsticker",
+   "title": "快速搜索网络表情",
+   "kind": "switch",
+   "default": false
+  },
+  {
+   "key": "quicksticker",
+   "title": "快捷发送图片或表情",
+   "kind": "switch",
+   "default": false
+  },
+  {
+   "key": "stickernote",
+   "title": "表情面板长按可快捷备注表情：待实现",
+   "kind": "switch",
+   "default": false
+  },
+  {
+   "kind": "note",
+   "title": "微信更新后类名可能变化，需要按版本调整 hook 点。"
+  }
+ ],
+ "script": "// 微信助手（我的版）—— 在微信里运行\n// 功能骨架：液态玻璃 / 语音转文字 / 网络表情搜索 / 快捷发送图片表情\n// 说明：每个功能都要用微信自己的类名和 selector。先用下面的\"探测\"日志找到类名，再补 hook。\nlog(\"wechat helper start\", device.model, \"iOS\", device.system);\n\nfunction check(name) {\n  try { return !!cls(name); } catch (e) { return false; }\n}\nfunction probe(names) {\n  const list = names.filter(check);\n  if (list.length) log(\"found:\", list.join(\", \"));\n  return list;\n}\n\n// ---------- 0. 先看微信里有哪些类（在 jinsb 日志里看） ----------\nprobe([\"MMTabBarView\", \"WCTableViewManager\", \"CMessageMgr\", \"MMChatInputToolView\",\n       \"MMChatRoomBarComponentView\", \"EmoticonStoreViewController\", \"MMPickerView\"]);\nlog(\"glass =\", pref(\"glass\"), \"voicetotext =\", pref(\"voicetotext\"),\n    \"searchsticker =\", pref(\"searchsticker\"), \"quicksticker =\", pref(\"quicksticker\"));\n\n// ---------- 1. 液态玻璃 ----------\n// 需要根据微信版本找到会显示玻璃效果的 view 类，然后在 init 后设置背景或隐藏。\n// 先保留开关，待找到类名再填。\nfunction applyGlass() {\n  if (!pref(\"enabled\") || !pref(\"glass\")) return;\n  // TODO: 找到类名后在这里实现\n}\nonPrefs(applyGlass);\napplyGlass();\n\n// ---------- 2. 语音自动转文字 ----------\n// 需要在语音消息的解析/回调处加 hook，拿到转写结果后写入消息。\nfunction applyVoiceNote() {\n  if (!pref(\"enabled\") || !pref(\"voicetotext\")) return;\n  // TODO: hook 语音播放/发送后的回调\n}\nonPrefs(applyVoiceNote);\n\n// ---------- 3. 快速搜索网络表情 ----------\n// 输入框文本变化时，调用微信的表情搜索接口。\nfunction applySearchSticker() {\n  if (!pref(\"enabled\") || !pref(\"searchsticker\")) return;\n  // TODO: hook 输入框的 textDidChange\n}\nonPrefs(applySearchSticker);\n\n// ---------- 4. 快捷发送图片/表情 ----------\nfunction applyQuickSticker() {\n  if (!pref(\"enabled\") || !pref(\"quicksticker\")) return;\n  // TODO: 长按备注并在输入框输入后快捷发送\n}\nonPrefs(applyQuickSticker);\n\nonSwitch(on => log(\"helper switched\", on));\n"
+}

@@ -3,16 +3,16 @@
  "description": "我自己的 jinsb 插件源（可以随便改）",
  "packages": [
   {
-   "id": "my.source.appdemo",
-   "name": "App 注入演示",
+   "id": "my.source.wechathelper",
+   "name": "微信助手（我的版）",
    "version": "1.0",
-   "author": "me",
-   "description": "示例：把这个 app 换成你要注入的 App。",
+   "author": "QQ127",
+   "description": "给微信注入的自用小插件：液态玻璃、语音转文字、搜索网络表情、快捷发送图片/表情（功能正在逐项实现）。",
    "section": "Apps",
    "app": "com.tencent.xin",
-   "file": "packages/my.source.appdemo-1.0.json",
-   "sha256": "54151730a58b0484d6d846e4f8ca12a09bb048ea4fb89fb1db86545e28fd36ea",
-   "icon": "icons/my.source.appdemo.png"
+   "file": "packages/my.source.wechathelper-1.0.json",
+   "sha256": "79e7e4b7a6c9538c3c13f8c898d7e47b92bb633d6d1ab0120543b34b5af6a2c6",
+   "icon": "icons/my.source.wechathelper.png"
   },
   {
    "id": "my.source.hello",
