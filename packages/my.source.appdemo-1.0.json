@@ -1,0 +1,22 @@
+{
+ "id": "my.source.appdemo",
+ "name": "App 注入演示",
+ "version": "1.0",
+ "author": "me",
+ "description": "示例：把这个 app 换成你要注入的 App。",
+ "section": "Apps",
+ "app": "com.tencent.xin",
+ "prefs": [
+  {
+   "key": "enabled",
+   "title": "启用",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "kind": "note",
+   "title": "把 package.json 的 app 改成目标 App 的 bundle id，再在 tweak.js 里写具体 hook。"
+  }
+ ],
+ "script": "// App 注入演示 —— 目标 App 由 package.json 的 \"app\" 字段决定\nlog(\"app tweak start on\", device.model);\n"
+}

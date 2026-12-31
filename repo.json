@@ -1,0 +1,41 @@
+{
+ "name": "我的源",
+ "description": "我自己的 jinsb 插件源（可以随便改）",
+ "packages": [
+  {
+   "id": "my.source.appdemo",
+   "name": "App 注入演示",
+   "version": "1.0",
+   "author": "me",
+   "description": "示例：把这个 app 换成你要注入的 App。",
+   "section": "Apps",
+   "app": "com.tencent.xin",
+   "file": "packages/my.source.appdemo-1.0.json",
+   "sha256": "54151730a58b0484d6d846e4f8ca12a09bb048ea4fb89fb1db86545e28fd36ea",
+   "icon": "icons/my.source.appdemo.png"
+  },
+  {
+   "id": "my.source.hello",
+   "name": "我的第一个插件",
+   "version": "1.0",
+   "author": "me",
+   "description": "一个最小的示例，拿来改。",
+   "section": "Examples",
+   "file": "packages/my.source.hello-1.0.json",
+   "sha256": "a903b9aefdaf8d6600f49dd834e74fc1f302ada8a2415e9c5a1dc4af97b41c76",
+   "icon": "icons/my.source.hello.png"
+  },
+  {
+   "id": "my.source.mytest",
+   "name": "我的测试插件",
+   "version": "1.0",
+   "author": "me",
+   "description": "只打日志、不改 App，方便反复试。bundle id 例子：com.tencent.xin 微信，com.ss.iphone.ugc.Aweme 抖音，com.tencent.mqq QQ",
+   "section": "Examples",
+   "file": "packages/my.source.mytest-1.0.json",
+   "sha256": "5bc62ab7c1afa52ea1733c44614b64378fcabb8dbd8213938f7b3fc808e56fde",
+   "icon": "icons/my.source.mytest.png"
+  }
+ ],
+ "icon": "icon.png"
+}
