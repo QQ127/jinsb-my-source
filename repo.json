@@ -50,12 +50,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.32.0",
+   "version": "0.33.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.32.0：根据面板诊断，隐藏灵动岛窗口后层的 MTMaterialView 黑色材质，让玻璃采样到外层背景。",
+   "description": "系统级灵动岛歌词 0.33.0：继续隐藏灵动岛窗口后层的全屏背景 UIView，尝试让 UIGlassEffect 采样到外层壁纸/应用。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.32.0.json",
-   "sha256": "e5622ca71ef9842e1f05c32a1c9dc1bca7be878173c733b0e3a2f66a464032de"
+   "file": "packages/my.source.islandlyrics-0.33.0.json",
+   "sha256": "1a043d47f2fa14cb3bedf55bb87c039111315370150037e1ba595f02e58dda8b"
   },
   {
    "id": "my.source.wechatmsgtime",
