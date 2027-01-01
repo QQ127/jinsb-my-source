@@ -105,13 +105,13 @@
   {
    "id": "my.source.qqmusiclyrics",
    "name": "QQ音乐歌词源",
-   "version": "0.1.0",
+   "version": "0.2.0",
    "author": "QQ127",
-   "description": "从 QQ 音乐读取当前歌词的探测版：把 QQ 音乐当前同步歌词写入 jinsb 日志，供后续灵动岛显示使用。",
+   "description": "QQ 音乐歌词源探测版 0.2：增加 hook 触发、管理器访问和 App 自身正在播放字段的诊断，仍只写日志。",
    "section": "灵动岛",
    "app": "com.tencent.QQMusic",
-   "file": "packages/my.source.qqmusiclyrics-0.1.0.json",
-   "sha256": "c4ed8a1bc1a5ef3d12074f9bf85702067f9368e16fa8991ebd259691863f5993"
+   "file": "packages/my.source.qqmusiclyrics-0.2.0.json",
+   "sha256": "4e12bdd4262e49e48cb620ee18be48fee2012dc087865da31293b470c067cbca"
   },
   {
    "id": "my.source.wechatswipeback",
