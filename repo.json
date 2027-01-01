@@ -5,13 +5,13 @@
   {
    "id": "my.source.wechathelper",
    "name": "微信助手（我的版）",
-   "version": "1.3",
+   "version": "1.4",
    "author": "QQ127",
    "description": "微信（com.tencent.xin）的 jinsb 注入插件，仿照黄白助手里截图提到的功能实现：液态玻璃、语音自动转文字、快速搜索网络表情、快捷发送图片/表情、侧滑返回（左边缘右滑 + 手指左滑）。JS 版是近似实现，不是原生 dylib 的逐行复刻。",
    "section": "Apps",
    "app": "com.tencent.xin",
-   "file": "packages/my.source.wechathelper-1.3.json",
-   "sha256": "42b58e1214adfa56f7865502c9308c40c19945e2eafca3590476c73a2c8d5d62",
+   "file": "packages/my.source.wechathelper-1.4.json",
+   "sha256": "14eda73053c9944939bb4375319c3305741876dda6f4631647dccd11fa2c7be3",
    "icon": "icons/my.source.wechathelper.png"
   },
   {
