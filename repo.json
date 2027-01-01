@@ -50,12 +50,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.18.0",
+   "version": "0.19.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.18.0：新增黑色灵动岛区域的前后高度、左右宽度调整（支持左右独立加宽），便于适配不同机型；外圈和歌词颜色都可选。",
+   "description": "系统级灵动岛歌词 0.19.0：黑色区域高度/宽度可调，外圈可选跟随进度、铺满或屏蔽；新增液态玻璃开关与透明度；外圈和歌词颜色可选。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.18.0.json",
-   "sha256": "6903818a351911b4f950baef47cb0b8eec432f95ce99ec54f49733bd73038902"
+   "file": "packages/my.source.islandlyrics-0.19.0.json",
+   "sha256": "827d8b697d1dfbcff0319848f478d6d55ec5dde5d3474dc320d0b318cb65b3a1"
   },
   {
    "id": "my.source.wechatmsgtime",
