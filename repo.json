@@ -63,13 +63,13 @@
   {
    "id": "my.source.wechatvoiceforward",
    "name": "语音转发",
-   "version": "1.7",
+   "version": "1.8",
    "author": "QQ127",
-   "description": "独立插件：微信聊天里长按语音消息出现“转发”，选好友/群后调用微信自己的语音接口真正发出一条可播放的语音。",
+   "description": "独立插件：微信聊天里长按语音消息出现“转发”，选好友/群后调用微信自己的语音接口真正发出一条可播放的语音；兼容 jinsb 2.4 的驻留脚本模式。",
    "section": "Apps",
    "app": "com.tencent.xin",
-   "file": "packages/my.source.wechatvoiceforward-1.7.json",
-   "sha256": "5bb282adb428345586c7ce280928a60fe25af1de5c021c09c00fd79aaa523833"
+   "file": "packages/my.source.wechatvoiceforward-1.8.json",
+   "sha256": "d715770f3dfd8726562f390b458756b083fc987a6cfd41990b7c10c2851b6493"
   }
  ],
  "icon": "icon.png"
