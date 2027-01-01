@@ -1,0 +1,26 @@
+{
+ "id": "my.source.momentsoriginal",
+ "name": "朋友圈原图",
+ "version": "1.0",
+ "author": "QQ127",
+ "description": "独立插件：发朋友圈时跳过微信客户端的图片压缩，使用原图上传（仅图片；微信服务器可能仍会再处理一次）。",
+ "section": "Apps",
+ "app": "com.tencent.xin",
+ "prefs": [
+  {
+   "kind": "note",
+   "title": "只负责朋友圈发原图，和微信助手、左滑返回互不影响。"
+  },
+  {
+   "key": "enabled",
+   "title": "启用朋友圈原图",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "kind": "note",
+   "title": "仅跳过微信客户端的图片压缩；服务器端仍可能压缩。视频不处理。"
+  }
+ ],
+ "script": "// 朋友圈原图（独立插件）\n// 微信发朋友圈时，图片会经过 WCMomentImageUploadHelper 的 compressImage:quality:；\n// 这里直接返回原图，跳过客户端压缩。\nlog(\"moments original start\", device.model, \"iOS\", device.system);\n\ntry {\n  hook(\"WCMomentImageUploadHelper\", \"compressImage:quality:\", function (self, orig, image, quality) {\n    if (pref(\"enabled\") && image) {\n      log(\"original image: skip compression\");\n      return image;\n    }\n    return orig(image, quality);\n  });\n} catch (e) { log(\"moments original upload helper hook err\", String(e)); }\n\n// 长图不长压缩（如果该类存在）\ntry {\n  if (cls(\"MMAssetTimeLineConfig\")) {\n    hook(\"MMAssetTimeLineConfig\", \"shouldCompressLongImage\", function (self, orig) {\n      return pref(\"enabled\") ? 0 : orig();\n    });\n  }\n} catch (e) { log(\"moments original long image hook err\", String(e)); }\n\nonPrefs(() => log(\"moments original prefs:\", pref(\"enabled\")));\nonSwitch(on => log(\"moments original switched\", on));\n"
+}
