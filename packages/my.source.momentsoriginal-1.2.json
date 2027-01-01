@@ -1,0 +1,32 @@
+{
+ "id": "my.source.momentsoriginal",
+ "name": "朋友圈原图",
+ "version": "1.2",
+ "author": "QQ127",
+ "description": "独立插件：发朋友圈的“拍摄 / 从手机相册选择”菜单里多一行“从相册选择（原图）”，选它就用原图上传（客户端不压缩）。",
+ "section": "Apps",
+ "app": "com.tencent.xin",
+ "prefs": [
+  {
+   "kind": "note",
+   "title": "发朋友圈时点右上角相机，菜单里会多一行“从相册选择（原图）”。"
+  },
+  {
+   "key": "enabled",
+   "title": "启用朋友圈原图",
+   "kind": "switch",
+   "default": true
+  },
+  {
+   "key": "alwaysoriginal",
+   "title": "总是发原图（不用选菜单）",
+   "kind": "switch",
+   "default": false
+  },
+  {
+   "kind": "note",
+   "title": "只跳过微信客户端的图片压缩；服务器端仍可能压缩，视频不处理。"
+  }
+ ],
+ "script": "// 朋友圈原图（独立插件）\n// 1. 在朋友圈“拍摄 / 从手机相册选择”的 WCActionSheet 里加一行“从相册选择（原图）”。\n// 2. 选了这一行时，压缩 hook 直接返回原图；也可以打开“总是发原图”。\nlog(\"moments original start\", device.model, \"iOS\", device.system);\n\nlet originalForThisPost = false;\nconst sheetInfos = [];\n\nfunction findInfo(sheet) {\n  for (const s of sheetInfos) {\n    try { if (s.sheet && s.sheet.isEqual_(sheet)) return s; } catch (e) {}\n  }\n  return null;\n}\n\nfunction collectTitles(sheet) {\n  const out = [];\n  try {\n    const arr = sheet.buttonTitleList();\n    if (arr && typeof arr.length === \"number\") {\n      for (let i = 0; i < arr.length; i++) out.push(String(arr[i]));\n    }\n  } catch (e) {}\n  try {\n    const n = Number(sheet.numberOfButtons());\n    for (let i = 0; i < n; i++) {\n      let t = \"\";\n      try { t = String(sheet.buttonTitleAtIndex_(i)); } catch (e) {}\n      out.push(t);\n    }\n  } catch (e) {}\n  return out;\n}\n\nfunction titleIndex(titles, needles) {\n  for (let i = 0; i < titles.length; i++) {\n    for (const n of needles) if (titles[i].indexOf(n) >= 0) return i;\n  }\n  return -1;\n}\n\n// 在朋友圈的发图选项菜单里加一行\ntry {\n  hook(\"WCActionSheet\", \"showInView:\", function (self, orig, view) {\n    if (pref(\"enabled\")) {\n      try {\n        const titles = collectTitles(self);\n        const all = titles.join(\" | \");\n        log(\"moments original WCActionSheet:\", all);\n        const album = titleIndex(titles, [\"相册\", \"相簿\"]);\n        const camera = titleIndex(titles, [\"拍摄\", \"拍照\", \"相机\"]);\n        if (album >= 0 && camera >= 0) {\n          originalForThisPost = false;\n          let our = -1;\n          if (!self.isContainButtonTitle_(\"从相册选择（原图）\")) {\n            our = Number(self.call(\"addCustomViewWithTitle:fontSize:fontColor:WithDesc:descFontSize:descFontColor:enable:\",\n              \"从相册选择（原图）\", 17, cls(\"UIColor\").labelColor(), \"不压缩图片到朋友圈\", 13, cls(\"UIColor\").secondaryLabelColor(), 1));\n          }\n          sheetInfos.push({ sheet: self, album: album, our: our });\n          log(\"moments original row added\", our, \"album\", album);\n        }\n      } catch (e) { log(\"moments original sheet err\", String(e)); }\n    }\n    return orig(view);\n  });\n} catch (e) { log(\"moments original sheet hook err\", String(e)); }\n\n// 点了我们加的那一行：按“从相册选择”的 index 继续走原逻辑，并标记这一条用原图\ntry {\n  hook(\"WCTimeLineViewController\", \"actionSheet:clickedButtonAtIndex:\", function (self, orig, sheet, index) {\n    try {\n      const info = findInfo(sheet);\n      if (info) {\n        if (Number(index) === info.our) {\n          originalForThisPost = true;\n          log(\"moments original row chosen\");\n          return orig(sheet, info.album);\n        }\n        originalForThisPost = false;\n      }\n    } catch (e) { log(\"moments original click err\", String(e)); }\n    return orig(sheet, index);\n  });\n} catch (e) { log(\"moments original click hook err\", String(e)); }\n\n// 压缩 hook：原图模式下直接返回图片本身\ntry {\n  hook(\"WCMomentImageUploadHelper\", \"compressImage:quality:\", function (self, orig, image, quality) {\n    if (pref(\"enabled\") && (pref(\"alwaysoriginal\") || originalForThisPost) && image) {\n      log(\"moments original: skip compression\");\n      return image;\n    }\n    return orig(image, quality);\n  });\n} catch (e) { log(\"moments original compress hook err\", String(e)); }\n\n// 长图不压缩（如果该类存在）\ntry {\n  if (cls(\"MMAssetTimeLineConfig\")) {\n    hook(\"MMAssetTimeLineConfig\", \"shouldCompressLongImage\", function (self, orig) {\n      return (pref(\"enabled\") && (pref(\"alwaysoriginal\") || originalForThisPost)) ? 0 : orig();\n    });\n  }\n} catch (e) { log(\"moments original long image hook err\", String(e)); }\n\n// ===== 诊断：找出 8.0.81 这个“拍摄/从手机相册选择”菜单到底是什么类 =====\ntry {\n  hook(\"WCTimeLineViewController\", \"showUploadOption:\", function (self, orig, arg) {\n    log(\"moments original showUploadOption called\", arg ? String(arg) : \"\");\n    return orig(arg);\n  });\n} catch (e) { log(\"moments original showUploadOption hook err\", String(e)); }\n\ntry {\n  hook(\"+UIMenu\", \"menuWithTitle:children:\", function (self, orig, title, children) {\n    try { log(\"moments original UIMenu:\", String(title), \"children\", children && typeof children.length === \"number\" ? children.length : \"?\"); } catch (e) {}\n    return orig(title, children);\n  });\n} catch (e) { log(\"moments original UIMenu hook err\", String(e)); }\n\ntry {\n  hook(\"+UIMenu\", \"menuWithTitle:image:identifier:options:children:\", function (self, orig, title, image, identifier, options, children) {\n    try { log(\"moments original UIMenu2:\", String(title)); } catch (e) {}\n    return orig(title, image, identifier, options, children);\n  });\n} catch (e) { log(\"moments original UIMenu2 hook err\", String(e)); }\n\ntry {\n  hook(\"+UIAlertController\", \"alertControllerWithTitle:message:preferredStyle:\", function (self, orig, title, message, style) {\n    try { log(\"moments original UIAlertController:\", String(title), String(message), style); } catch (e) {}\n    return orig(title, message, style);\n  });\n} catch (e) { log(\"moments original UIAlertController hook err\", String(e)); }\n\n\nonPrefs(() => log(\"moments original prefs:\", pref(\"enabled\"), pref(\"alwaysoriginal\")));\nonSwitch(on => log(\"moments original switched\", on));\n"
+}
