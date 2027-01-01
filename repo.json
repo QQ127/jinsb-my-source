@@ -28,13 +28,13 @@
   {
    "id": "my.source.momentsoriginal",
    "name": "朋友圈原图",
-   "version": "1.5",
+   "version": "1.6",
    "author": "QQ127",
-   "description": "独立插件：发朋友圈的“拍摄 / 从手机相册选择”菜单里多一行“从相册选择（原图）”，选它就用原图上传（客户端不压缩）。",
+   "description": "独立插件：朋友圈“从手机相册选择”后，相册界面里出现微信自带的“原图”勾选框（勾选发原图，不勾走默认压缩）；也支持设置里“总是发原图”。",
    "section": "Apps",
    "app": "com.tencent.xin",
-   "file": "packages/my.source.momentsoriginal-1.5.json",
-   "sha256": "9d45a88f0655d3841fe5a3cfe41939e0445c1473fc35fa3bbffe3a899124abd5",
+   "file": "packages/my.source.momentsoriginal-1.6.json",
+   "sha256": "8cf5155862793ff28499db80b298e3c8932239a627a47fdf7cfe7f5fe762ef4d",
    "icon": "icons/my.source.momentsoriginal.png"
   },
   {
