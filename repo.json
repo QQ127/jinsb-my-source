@@ -50,12 +50,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.37.0",
+   "version": "0.38.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.37.0：稳定性修复——不再全局枚举 UILabel，窗口后层黑底改为只降 alpha 不隐藏，保留外圈路径；减少注入/respring 重启。",
+   "description": "系统级灵动岛歌词 0.38.0：布局钩子内立即扫描系统歌词标签（不等定时器），透明度滑块说明改为 0=最不透明、100=完全透明，并增加歌词抓取诊断。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.37.0.json",
-   "sha256": "fbdaa11c975adc4a90af0d45f0537f413d900807e76b41cd95714250e0722943"
+   "file": "packages/my.source.islandlyrics-0.38.0.json",
+   "sha256": "122057bfcb5c595b628b74301a1eb17229c9108b816b95baa7416d8fc1025695"
   },
   {
    "id": "my.source.wechatmsgtime",
