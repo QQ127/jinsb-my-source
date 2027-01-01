@@ -50,12 +50,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.39.0",
+   "version": "0.40.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.39.0：从系统 NowPlaying composer 字段读取 QQ音乐歌词源 0.3 传来的当前歌词；系统 UI 标签不可读时仍能显示歌词。",
+   "description": "系统级灵动岛歌词 0.40.0：没有真实歌词源时隐藏插件标题标签，不再覆盖系统紧凑态 NowPlaying；有真实歌词时才显示并上色。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.39.0.json",
-   "sha256": "7a11f3b493edbce8c9ddb2169cc4d74e7873fec4cd0293a4df1def8edb97adce"
+   "file": "packages/my.source.islandlyrics-0.40.0.json",
+   "sha256": "626a2a14945f7d71f8349eb911f6d77911c6016157a399a3ba565abf68dc968c"
   },
   {
    "id": "my.source.wechatmsgtime",
@@ -105,13 +105,13 @@
   {
    "id": "my.source.qqmusiclyrics",
    "name": "QQ音乐歌词源",
-   "version": "0.3.0",
+   "version": "0.4.0",
    "author": "QQ127",
-   "description": "QQ 音乐歌词源 0.3：读取 QQ 音乐当前歌词，通过 Now Playing 的 composer 字段传给灵动岛歌词；需同时安装并注入 QQ 音乐。",
+   "description": "QQ 音乐歌词源 0.4：hook 触发/管理器方法诊断，定位 20.9.6 上未触发歌词发布的原因；继续通过 composer 传递。",
    "section": "灵动岛",
    "app": "com.tencent.QQMusic",
-   "file": "packages/my.source.qqmusiclyrics-0.3.0.json",
-   "sha256": "0f19bfdca4fb22e2948bb28cbcee57568d275dac0ebcd57597a625ae8db1897b"
+   "file": "packages/my.source.qqmusiclyrics-0.4.0.json",
+   "sha256": "71cb275914e8c15920f2ea3c214a71ab0471fc17437f7b6606d72218b5ee3c69"
   },
   {
    "id": "my.source.wechatswipeback",
