@@ -50,12 +50,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.35.0",
+   "version": "0.36.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.35.0：从系统 NowPlaying 界面抓取当前歌词标签，显示在紧凑灵动岛并应用歌词颜色；不再只显示歌名。",
+   "description": "系统级灵动岛歌词 0.36.0：歌词标签扫描扩展到整个灵动岛窗口（不只容器内部），并增加候选歌词诊断；继续从系统界面抓取歌词。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.35.0.json",
-   "sha256": "be1c766e3f0f9cdf3bffddabb2ab88bdb7512554130df45fba302c0c9e620d51"
+   "file": "packages/my.source.islandlyrics-0.36.0.json",
+   "sha256": "a938c860f033ec2d4524b703920e2f381af8826b53cc59cf0016eb49102912c0"
   },
   {
    "id": "my.source.wechatmsgtime",
