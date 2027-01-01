@@ -50,12 +50,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.5.0",
+   "version": "0.6.0",
    "author": "QQ127",
-   "description": "系统级原生灵动岛测试版 0.5.0：仅紧凑显示测试文字，并修正系统播放信息候选过滤，继续读取封面/进度所需数据。",
+   "description": "系统级原生灵动岛测试版 0.6.0：仅紧凑显示，并尝试用 jinsb 内部工具直接读取系统 MediaRemote 播放信息（歌名/封面/时长/进度）。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.5.0.json",
-   "sha256": "603c0e23b260a1fbcdd8864c961025dd5a17db26128b149ae7368795516e02eb"
+   "file": "packages/my.source.islandlyrics-0.6.0.json",
+   "sha256": "e4ee4b62ad42b53991d53695fc2eb8a974bfb055556381e9bc1f08421288fb62"
   },
   {
    "id": "my.source.wechatmsgtime",
