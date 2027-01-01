@@ -50,12 +50,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.34.0",
+   "version": "0.35.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.34.0：修复外圈 setPath 崩溃（保留路径对象生命周期）；修复封面取色字段误选和系统封面取色，恢复跟随专辑颜色。",
+   "description": "系统级灵动岛歌词 0.35.0：从系统 NowPlaying 界面抓取当前歌词标签，显示在紧凑灵动岛并应用歌词颜色；不再只显示歌名。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.34.0.json",
-   "sha256": "05f35241174febecff5aecfb92bea440c93c1dbb9dea7e0ff30140566b210ce8"
+   "file": "packages/my.source.islandlyrics-0.35.0.json",
+   "sha256": "be1c766e3f0f9cdf3bffddabb2ab88bdb7512554130df45fba302c0c9e620d51"
   },
   {
    "id": "my.source.wechatmsgtime",
