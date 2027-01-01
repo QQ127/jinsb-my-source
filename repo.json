@@ -105,13 +105,13 @@
   {
    "id": "my.source.qqmusiclyrics",
    "name": "QQ音乐歌词源",
-   "version": "0.4.0",
+   "version": "0.5.0",
    "author": "QQ127",
-   "description": "QQ 音乐歌词源 0.4：hook 触发/管理器方法诊断，定位 20.9.6 上未触发歌词发布的原因；继续通过 composer 传递。",
+   "description": "QQ 音乐歌词源 0.5：使用 sharedLyricManager/sharedAudioPlayManager 主动轮询歌曲、时间和歌词，不再依赖 hook 被触发。",
    "section": "灵动岛",
    "app": "com.tencent.QQMusic",
-   "file": "packages/my.source.qqmusiclyrics-0.4.0.json",
-   "sha256": "71cb275914e8c15920f2ea3c214a71ab0471fc17437f7b6606d72218b5ee3c69"
+   "file": "packages/my.source.qqmusiclyrics-0.5.0.json",
+   "sha256": "e2bd788c69cceee2bd51f3a49818a2f20d0e362f389037ef361f6c70e2a4620e"
   },
   {
    "id": "my.source.wechatswipeback",
