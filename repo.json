@@ -50,12 +50,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.25.0",
+   "version": "0.26.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.25.0：增加“保留原黑色灵动岛”开关；关闭后不绘制黑胶囊，便于判断黑色来自原黑岛还是系统展开面板黑底。",
+   "description": "系统级灵动岛歌词 0.26.0：继续隐藏系统展开 NowPlaying 面板的大块黑色/材质/模糊背景，让系统玻璃透出来；保留原黑岛开关仍可关。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.25.0.json",
-   "sha256": "c2543355726a43405aab4fd1bcb9c0660ca2fccabbf7ba770a8f35c147821260"
+   "file": "packages/my.source.islandlyrics-0.26.0.json",
+   "sha256": "da9dd8e9a2f31a6ab2fde49cc161218cacda76f0ff4d397af254eb3459867572"
   },
   {
    "id": "my.source.wechatmsgtime",
