@@ -25,18 +25,6 @@
    "sha256": "13b0068547bc959610dbf8b2e914fffda92a2ef70f43175bfd1a142be039f257"
   },
   {
-   "id": "my.source.wechathelper",
-   "name": "微信助手",
-   "version": "3.0",
-   "author": "QQ127",
-   "description": "微信（com.tencent.xin）的 jinsb 注入插件：液态玻璃、语音自动转文字、快速搜索网络表情、快捷发送图片/表情。滑动返回已拆为独立插件「左滑返回」。",
-   "section": "Apps",
-   "app": "com.tencent.xin",
-   "file": "packages/my.source.wechathelper-3.0.json",
-   "sha256": "f0ad403a4241afe4a7085fbca19ad26e71e6e608ee5000cd44e43e3802239e25",
-   "icon": "icons/my.source.wechathelper.png"
-  },
-  {
    "id": "my.source.hello",
    "name": "我的第一个插件",
    "version": "1.0",
@@ -90,28 +78,6 @@
    "file": "packages/my.source.mytest-1.0.json",
    "sha256": "5bc62ab7c1afa52ea1733c44614b64378fcabb8dbd8213938f7b3fc808e56fde",
    "icon": "icons/my.source.mytest.png"
-  },
-  {
-   "id": "my.source.neteaselyrics",
-   "name": "网易云歌词源",
-   "version": "0.1.0",
-   "author": "QQ127",
-   "description": "从网易云音乐读取当前歌词的探测版：把网易云当前高亮歌词写入 jinsb 日志，供后续灵动岛显示使用。",
-   "section": "灵动岛",
-   "app": "com.netease.cloudmusic",
-   "file": "packages/my.source.neteaselyrics-0.1.0.json",
-   "sha256": "b0f1ece05617f6256b33e30833e08077ce50d02877027875b92d2b45db2cf0a1"
-  },
-  {
-   "id": "my.source.qqmusiclyrics",
-   "name": "QQ音乐歌词源",
-   "version": "0.7.0",
-   "author": "QQ127",
-   "description": "QQ 音乐歌词源 0.7：默认静音诊断日志，只保留异常/失败类；需要排查时打开“调试日志”。",
-   "section": "灵动岛",
-   "app": "com.tencent.QQMusic",
-   "file": "packages/my.source.qqmusiclyrics-0.7.0.json",
-   "sha256": "808c700c87aa971ac7d4e94c179e590c307bb6a74a1a4e54c453f0838d6e778c"
   },
   {
    "id": "my.source.wechatswipeback",
