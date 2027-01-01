@@ -50,12 +50,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.14.0",
+   "version": "0.15.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.14.0：只保留一条专辑主色进度弧；新增外圈位置、外圈线宽、灵动岛额外高度/宽度设置；暂停/停止和进入当前播放 App 时隐藏。",
+   "description": "系统级灵动岛歌词 0.15.0：外圈跟随专辑主色，歌词颜色可跟随专辑或自选；支持外圈位置/线宽和灵动岛尺寸调整；修复进入当前播放 App 后外圈仍显示。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.14.0.json",
-   "sha256": "b4653bcd6a7668ab18b1aac28824ee3924059dd2167433446ec7a772881f7d29"
+   "file": "packages/my.source.islandlyrics-0.15.0.json",
+   "sha256": "b991c870d19d38bb1c44d5c2dd86c6585f0fa194cfbc43ebaefa5e28bd28b9e2"
   },
   {
    "id": "my.source.wechatmsgtime",
