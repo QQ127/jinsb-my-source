@@ -50,12 +50,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.44.0",
+   "version": "0.45.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.44.0：默认静音所有诊断日志，只保留异常/失败类日志；需要排查时可在设置打开“调试日志”。",
+   "description": "系统级灵动岛歌词 0.45.0：液态玻璃透明度 0 端加入深色背板，透明度越低越不透明，避免文字看不清；高透明度仍保持透明玻璃。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.44.0.json",
-   "sha256": "d9357ead5f1013ebf754f1c640c07dbeb3865f26454b3d06c66d208c08b4ed67"
+   "file": "packages/my.source.islandlyrics-0.45.0.json",
+   "sha256": "f84810ef6400776d0a021fee3b781acfc2c68880d4c79a9b443ad1743dac496e"
   },
   {
    "id": "my.source.wechatmsgtime",
