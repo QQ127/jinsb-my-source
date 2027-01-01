@@ -50,12 +50,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.41.0",
+   "version": "0.42.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.41.0：修复歌手字段变化把歌词清空导致的闪烁；可从系统 MediaRemote 歌手字段读取 QQ 音乐当前歌词行。",
+   "description": "系统级灵动岛歌词 0.42.0：歌曲开始时先显示歌名，拿到歌词行后替换为歌词；不再在等待歌词时隐藏紧凑标签。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.41.0.json",
-   "sha256": "c917aed9baf81e13cba8d6da69f1ae27044bfb99b3ba1752358d43aaa2334230"
+   "file": "packages/my.source.islandlyrics-0.42.0.json",
+   "sha256": "455440cdbbc130bd93388d03022e786552268729cc973d5eda6ccaae52d19061"
   },
   {
    "id": "my.source.wechatmsgtime",
