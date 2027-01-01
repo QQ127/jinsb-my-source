@@ -48,6 +48,16 @@
    "icon": "icons/my.source.hello.png"
   },
   {
+   "id": "my.source.islandlyrics",
+   "name": "灵动岛歌词",
+   "version": "0.1.0",
+   "author": "QQ127",
+   "description": "系统级灵动岛歌词插件的探测版：读取正在播放信息和灵动岛接口，暂时只写日志，不显示歌词。",
+   "section": "灵动岛",
+   "file": "packages/my.source.islandlyrics-0.1.0.json",
+   "sha256": "8fa98fbf18cbec36ca9cee67ce34caca274ed10883a9722c70a48dfb58198a21"
+  },
+  {
    "id": "my.source.wechatmsgtime",
    "name": "消息时间",
    "version": "1.2.2",
@@ -80,6 +90,28 @@
    "file": "packages/my.source.mytest-1.0.json",
    "sha256": "5bc62ab7c1afa52ea1733c44614b64378fcabb8dbd8213938f7b3fc808e56fde",
    "icon": "icons/my.source.mytest.png"
+  },
+  {
+   "id": "my.source.neteaselyrics",
+   "name": "网易云歌词源",
+   "version": "0.1.0",
+   "author": "QQ127",
+   "description": "从网易云音乐读取当前歌词的探测版：把网易云当前高亮歌词写入 jinsb 日志，供后续灵动岛显示使用。",
+   "section": "灵动岛",
+   "app": "com.netease.cloudmusic",
+   "file": "packages/my.source.neteaselyrics-0.1.0.json",
+   "sha256": "b0f1ece05617f6256b33e30833e08077ce50d02877027875b92d2b45db2cf0a1"
+  },
+  {
+   "id": "my.source.qqmusiclyrics",
+   "name": "QQ音乐歌词源",
+   "version": "0.1.0",
+   "author": "QQ127",
+   "description": "从 QQ 音乐读取当前歌词的探测版：把 QQ 音乐当前同步歌词写入 jinsb 日志，供后续灵动岛显示使用。",
+   "section": "灵动岛",
+   "app": "com.tencent.QQMusic",
+   "file": "packages/my.source.qqmusiclyrics-0.1.0.json",
+   "sha256": "c4ed8a1bc1a5ef3d12074f9bf85702067f9368e16fa8991ebd259691863f5993"
   },
   {
    "id": "my.source.wechatswipeback",
