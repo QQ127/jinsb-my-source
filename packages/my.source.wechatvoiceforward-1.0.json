@@ -1,0 +1,22 @@
+{
+ "id": "my.source.wechatvoiceforward",
+ "name": "语音转发",
+ "version": "1.0",
+ "author": "QQ127",
+ "description": "独立插件：微信聊天里长按语音消息，菜单里多一个“转发”，选好友/群后以可播放的语音消息发出去。",
+ "section": "Apps",
+ "app": "com.tencent.xin",
+ "prefs": [
+  {
+   "kind": "note",
+   "title": "长按语音消息 → 转发 → 选好友/群；对方收到的是可直接播放的语音。"
+  },
+  {
+   "key": "enabled",
+   "title": "启用语音转发",
+   "kind": "switch",
+   "default": true
+  }
+ ],
+ "script": "// 语音转发（独立插件）\n// 给语音消息的长按菜单补上“转发”，交给微信原生转发流程。\nlog(\"voice forward start\", device.model, \"iOS\", device.system);\n\nconst on = key => !!(pref(\"enabled\") && pref(key));\nlet warned = false;\n\nfunction msgWrapOf(view) {\n  try {\n    const vm = view.viewModel();\n    if (vm) return vm.messageWrap();\n  } catch (e) {\n    if (!warned) { warned = true; log(\"voice forward: viewModel err\", String(e)); }\n  }\n  try {\n    const vm2 = view.valueForKey_(\"viewModel\");\n    if (vm2) return vm2.messageWrap();\n  } catch (e) {}\n  return null;\n}\nfunction isVoice(view) {\n  try {\n    const w = msgWrapOf(view);\n    return !!(w && w.IsVoiceMsg());\n  } catch (e) { return false; }\n}\nfunction itemTitle(it) {\n  try { return String(it.title()); } catch (e) { return \"\"; }\n}\nfunction itemAction(it) {\n  try { return String(it.action()); } catch (e) { return \"\"; }\n}\nfunction itemCount(items) {\n  try { return Number(items.length); } catch (e) { return 0; }\n}\nfunction titlesOf(items) {\n  const out = [];\n  const n = itemCount(items);\n  for (let i = 0; i < n; i++) out.push(itemTitle(items[i]));\n  return out.join(\" | \");\n}\nfunction hasForward(items) {\n  const n = itemCount(items);\n  for (let i = 0; i < n; i++) {\n    const it = items[i];\n    if (!it) continue;\n    if (itemTitle(it).indexOf(\"转发\") >= 0) return true;\n    if (itemAction(it) === \"onForward:\") return true;\n  }\n  return false;\n}\nfunction ensureForward(view, items, createIfMissing) {\n  try {\n    if (!on(\"enabled\") || !isVoice(view)) return items;\n    let arr = items;\n    if (!arr) {\n      if (!createIfMissing) return items;\n      arr = [];\n    }\n    if (typeof arr.length !== \"number\") return items;\n    if (hasForward(arr)) return arr;\n    let item = null;\n    try { item = view.forwardMenuItem(); } catch (e) {}\n    if (!item) {\n      try { item = cls(\"UIMenuItem\").alloc().initWithTitle_action_(\"转发\", \"onForward:\"); } catch (e) {}\n    }\n    if (!item) return arr;\n    arr.push(item);\n    log(\"voice forward: menu item added\");\n    return arr;\n  } catch (e) {\n    log(\"voice forward: ensure err\", String(e));\n    return items;\n  }\n}\n\n// 微信自身禁止转发的判断：语音放开\ntry {\n  hook(\"CMessageWrap\", \"IsMsgBubbleForbidForward\", function (self, orig) {\n    if (on(\"enabled\") && self.IsVoiceMsg()) return 0;\n    return orig();\n  });\n} catch (e) { log(\"voice forward: forbid hook err\", String(e)); }\n\ntry {\n  hook(\"BaseMessageCellView\", \"canShowForwardMenuItem\", function (self, orig) {\n    if (on(\"enabled\") && isVoice(self)) return 1;\n    return orig();\n  });\n} catch (e) { log(\"voice forward: canShow hook err\", String(e)); }\n\ntry {\n  hook(\"BaseMessageCellView\", \"canPerformAction:withSender:\", function (self, orig, sel, sender) {\n    if (on(\"enabled\") && String(sel) === \"onForward:\" && isVoice(self)) return 1;\n    return orig(sel, sender);\n  });\n} catch (e) { log(\"voice forward: canPerform hook err\", String(e)); }\n\nfunction menuHook(self, orig) {\n  const arr = orig();\n  try {\n    if (on(\"enabled\") && isVoice(self)) log(\"voice forward: menu items\", titlesOf(arr));\n  } catch (e) {}\n  return ensureForward(self, arr, true);\n}\ntry { hook(\"BaseMessageCellView\", \"operationMenuItems\", menuHook); } catch (e) { log(\"voice forward: base menu hook err\", String(e)); }\ntry { hook(\"VoiceMessageCellView\", \"operationMenuItems\", menuHook); } catch (e) { log(\"voice forward: voice menu hook err\", String(e)); }\n\ntry {\n  hook(\"BaseMessageCellView\", \"filteredMenuItems:\", function (self, orig, items) {\n    const r = orig(items);\n    return ensureForward(self, r, false);\n  });\n} catch (e) {}\n\ntry {\n  hook(\"BaseMessageCellView\", \"onForward:\", function (self, orig, sender) {\n    try { if (isVoice(self)) log(\"voice forward: onForward called\"); } catch (e) {}\n    return orig(sender);\n  });\n} catch (e) {}\n\nonPrefs(() => log(\"voice forward prefs:\", pref(\"enabled\")));\nonSwitch(on => log(\"voice forward switched\", on));\n"
+}

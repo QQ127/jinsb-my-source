@@ -59,6 +59,17 @@
    "file": "packages/my.source.wechatswipeback-1.3.json",
    "sha256": "f31dfa820762870a4b4e2ec7131bb51950d54b2a140a979a1335d2c0320b6987",
    "icon": "icons/my.source.wechatswipeback.png"
+  },
+  {
+   "id": "my.source.wechatvoiceforward",
+   "name": "语音转发",
+   "version": "1.0",
+   "author": "QQ127",
+   "description": "独立插件：微信聊天里长按语音消息，菜单里多一个“转发”，选好友/群后以可播放的语音消息发出去。",
+   "section": "Apps",
+   "app": "com.tencent.xin",
+   "file": "packages/my.source.wechatvoiceforward-1.0.json",
+   "sha256": "75e3f64455f2f592f9c4603f679bdeb0a3af455ead7e1cf92bd6c45faf701848"
   }
  ],
  "icon": "icon.png"
