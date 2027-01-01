@@ -5,13 +5,13 @@
   {
    "id": "my.source.wechatantigroup",
    "name": "防拉群",
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": "QQ127",
    "description": "别人把你拉进群后自动退群（秒退）。微信没有可用的“禁止被拉群”接口，无法阻止服务端先把你加进去，只能检测到入群提示后立刻退出。",
    "section": "Apps",
    "app": "com.tencent.xin",
-   "file": "packages/my.source.wechatantigroup-1.0.2.json",
-   "sha256": "0da7ebbbcd00344126408b7946ade8b307c0d039c7515e3c13eae508a9c6e3be"
+   "file": "packages/my.source.wechatantigroup-1.0.3.json",
+   "sha256": "8846f95042eecc062efda662e537cf562a3e4269fd02044c14b093712b4dcceb"
   },
   {
    "id": "my.source.wechatantirevoke",
