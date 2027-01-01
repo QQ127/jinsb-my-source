@@ -50,12 +50,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.21.0",
+   "version": "0.22.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.21.0：液态玻璃保留原黑色灵动岛，只让扩展区域变玻璃；透明度改为越大越透明，范围 0-100%。",
+   "description": "系统级灵动岛歌词 0.22.0：液态玻璃保留原黑色灵动岛，隐藏系统黑色外框/阴影，让玻璃自身边框显示；透明度越大越透明。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.21.0.json",
-   "sha256": "2517ae49f5400b881f77d653b7f003061d3c39d949ea40fabf93c4f2fc780867"
+   "file": "packages/my.source.islandlyrics-0.22.0.json",
+   "sha256": "daceae04b22e127f3a715396d8c112b8539eff4fb350454466e13e168e6e6eaf"
   },
   {
    "id": "my.source.wechatmsgtime",
