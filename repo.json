@@ -5,13 +5,13 @@
   {
    "id": "my.source.wechathelper",
    "name": "微信助手",
-   "version": "1.9",
+   "version": "2.0",
    "author": "QQ127",
-   "description": "微信（com.tencent.xin）的 jinsb 注入插件：液态玻璃、语音自动转文字、快速搜索网络表情、快捷发送图片/表情、侧滑返回（左边缘右滑 + 手指左滑）。JS 版是近似实现，不是原生 dylib 的逐行复刻。",
+   "description": "微信（com.tencent.xin）的 jinsb 注入插件：液态玻璃、语音自动转文字、快速搜索网络表情、快捷发送图片/表情、左右滑动返回。JS 版是近似实现，不是原生 dylib 的逐行复刻。",
    "section": "Apps",
    "app": "com.tencent.xin",
-   "file": "packages/my.source.wechathelper-1.9.json",
-   "sha256": "d54207bbf689019b0c6273dea268ac49a84bc505e234a7110789aa4f10560055",
+   "file": "packages/my.source.wechathelper-2.0.json",
+   "sha256": "cc5d55653e9dd45c03222b25d53ae4e42f7b2d578210dfa20891c7de4c60ca5d",
    "icon": "icons/my.source.wechathelper.png"
   },
   {
