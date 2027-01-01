@@ -50,12 +50,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.27.0",
+   "version": "0.28.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.27.0：撤回 0.26 误隐藏歌词/封面的展开面板大背景清理，恢复内容；紧凑岛玻璃与原黑岛开关保留。",
+   "description": "系统级灵动岛歌词 0.28.0：去掉高频 MediaRemote/歌曲/取色/外圈状态等调试日志，只保留启动、玻璃开关和异常。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.27.0.json",
-   "sha256": "02589468e392e5cdd03d6769cca4aa27952b2c53c5385ce0e892cae8b38b7c28"
+   "file": "packages/my.source.islandlyrics-0.28.0.json",
+   "sha256": "c69c5682d6f6d8541742413cffd7e29d0ff9177fa1c021ced4c6f83dc42cb395"
   },
   {
    "id": "my.source.wechatmsgtime",
