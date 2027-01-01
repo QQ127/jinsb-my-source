@@ -5,13 +5,13 @@
   {
    "id": "my.source.wechatantirevoke",
    "name": "防撤回提示",
-   "version": "1.1.0",
+   "version": "1.1.1",
    "author": "QQ127",
    "description": "独立插件：对方撤回消息时保留原消息，并在聊天里插入一条居中提示，格式如“张三 在 14:23:05 撤回了：原消息内容”；提示文字颜色可设置。",
    "section": "Apps",
    "app": "com.tencent.xin",
-   "file": "packages/my.source.wechatantirevoke-1.1.0.json",
-   "sha256": "4f5bc17eaf03f94ee5e0b2d97e43f57b3577c3e58529b401334c4d3b30430007"
+   "file": "packages/my.source.wechatantirevoke-1.1.1.json",
+   "sha256": "13b0068547bc959610dbf8b2e914fffda92a2ef70f43175bfd1a142be039f257"
   },
   {
    "id": "my.source.wechathelper",
