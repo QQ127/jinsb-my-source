@@ -55,7 +55,7 @@
    "description": "系统级原生灵动岛测试版 0.5.0：仅紧凑显示测试文字，并修正系统播放信息候选过滤，继续读取封面/进度所需数据。",
    "section": "灵动岛",
    "file": "packages/my.source.islandlyrics-0.5.0.json",
-   "sha256": "7d97bfc5c4e9c2b9e557dcd05741509ababa01424bf424ae78c656e6310ee465"
+   "sha256": "603c0e23b260a1fbcdd8864c961025dd5a17db26128b149ae7368795516e02eb"
   },
   {
    "id": "my.source.wechatmsgtime",
