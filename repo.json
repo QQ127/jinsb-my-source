@@ -50,12 +50,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.31.0",
+   "version": "0.32.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.31.0：加入临时面板结构诊断，定位展开 NowPlaying 背后黑色层来自哪个类；不改动内容。",
+   "description": "系统级灵动岛歌词 0.32.0：根据面板诊断，隐藏灵动岛窗口后层的 MTMaterialView 黑色材质，让玻璃采样到外层背景。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.31.0.json",
-   "sha256": "f99ba640ae831bd00b76b3ceedb127a317d52e90723ed3d4546a5f6d4000b9ed"
+   "file": "packages/my.source.islandlyrics-0.32.0.json",
+   "sha256": "e5622ca71ef9842e1f05c32a1c9dc1bca7be878173c733b0e3a2f66a464032de"
   },
   {
    "id": "my.source.wechatmsgtime",
