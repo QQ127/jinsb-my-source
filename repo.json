@@ -11,7 +11,7 @@
    "section": "Apps",
    "app": "com.tencent.xin",
    "file": "packages/my.source.wechatantirevoke-1.0.0.json",
-   "sha256": "d24fd0e0b8ad7b1283acc55418b13433aab0209e44849e540679d4c150e6f612"
+   "sha256": "adb603381217e052e004666ca6363d3c9f0ea8da0942715ad98c3cbddf4ec804"
   },
   {
    "id": "my.source.wechathelper",
