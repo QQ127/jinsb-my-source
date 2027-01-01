@@ -50,12 +50,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.29.0",
+   "version": "0.30.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.29.0：清理灵动岛容器父级和窗口的黑色底层（不隐藏内容），让玻璃能采样到后面的壁纸。",
+   "description": "系统级灵动岛歌词 0.30.0：修复日志过滤导致玻璃日志也丢失的问题；只静音高频 MediaRemote/歌曲/取色探测日志。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.29.0.json",
-   "sha256": "32ed6dc6a01b16c1c7f698c822a85701d2057600606c2f1f46f03fc866fb7204"
+   "file": "packages/my.source.islandlyrics-0.30.0.json",
+   "sha256": "2e3685d548d0ec518848b2e4e078469af5680f65966c6a8e32ad9d91bf7e7974"
   },
   {
    "id": "my.source.wechatmsgtime",
