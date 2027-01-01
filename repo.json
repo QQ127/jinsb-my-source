@@ -51,13 +51,13 @@
   {
    "id": "my.source.wechatswipeback",
    "name": "左滑返回",
-   "version": "1.0",
+   "version": "1.1",
    "author": "QQ127",
    "description": "独立插件：从屏幕右边缘向左滑、左边缘向右滑都能返回上一页（直接 pop）。朋友圈右边缘带透明窄条，避免被微信自己的手势抢走。",
    "section": "Apps",
    "app": "com.tencent.xin",
-   "file": "packages/my.source.wechatswipeback-1.0.json",
-   "sha256": "ebd766bc9e26e9ef293d0bd2ce6c19500647bf9bd9db56aed3c3184cec8f826f",
+   "file": "packages/my.source.wechatswipeback-1.1.json",
+   "sha256": "b99f58ffbebde08393a40339c5368aa8716d7f3fc7052f300b0bec1c0e8ef78a",
    "icon": "icons/my.source.wechatswipeback.png"
   }
  ],
