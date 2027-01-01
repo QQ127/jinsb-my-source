@@ -50,12 +50,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.38.0",
+   "version": "0.39.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.38.0：布局钩子内立即扫描系统歌词标签（不等定时器），透明度滑块说明改为 0=最不透明、100=完全透明，并增加歌词抓取诊断。",
+   "description": "系统级灵动岛歌词 0.39.0：从系统 NowPlaying composer 字段读取 QQ音乐歌词源 0.3 传来的当前歌词；系统 UI 标签不可读时仍能显示歌词。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.38.0.json",
-   "sha256": "122057bfcb5c595b628b74301a1eb17229c9108b816b95baa7416d8fc1025695"
+   "file": "packages/my.source.islandlyrics-0.39.0.json",
+   "sha256": "7a11f3b493edbce8c9ddb2169cc4d74e7873fec4cd0293a4df1def8edb97adce"
   },
   {
    "id": "my.source.wechatmsgtime",
@@ -105,13 +105,13 @@
   {
    "id": "my.source.qqmusiclyrics",
    "name": "QQ音乐歌词源",
-   "version": "0.2.0",
+   "version": "0.3.0",
    "author": "QQ127",
-   "description": "QQ 音乐歌词源探测版 0.2：增加 hook 触发、管理器访问和 App 自身正在播放字段的诊断，仍只写日志。",
+   "description": "QQ 音乐歌词源 0.3：读取 QQ 音乐当前歌词，通过 Now Playing 的 composer 字段传给灵动岛歌词；需同时安装并注入 QQ 音乐。",
    "section": "灵动岛",
    "app": "com.tencent.QQMusic",
-   "file": "packages/my.source.qqmusiclyrics-0.2.0.json",
-   "sha256": "4e12bdd4262e49e48cb620ee18be48fee2012dc087865da31293b470c067cbca"
+   "file": "packages/my.source.qqmusiclyrics-0.3.0.json",
+   "sha256": "0f19bfdca4fb22e2948bb28cbcee57568d275dac0ebcd57597a625ae8db1897b"
   },
   {
    "id": "my.source.wechatswipeback",
