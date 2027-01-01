@@ -3,6 +3,17 @@
  "description": "我自己的 jinsb 插件源（可以随便改）",
  "packages": [
   {
+   "id": "my.source.wechatantigroup",
+   "name": "防拉群",
+   "version": "1.0.0",
+   "author": "QQ127",
+   "description": "别人把你拉进群后自动退群（秒退）。微信没有可用的“禁止被拉群”接口，无法阻止服务端先把你加进去，只能检测到入群提示后立刻退出。",
+   "section": "Apps",
+   "app": "com.tencent.xin",
+   "file": "packages/my.source.wechatantigroup-1.0.0.json",
+   "sha256": "8c37314eb1e464e61633f28cecfe79bbf978c658d29eaca36c376ae45ecf0723"
+  },
+  {
    "id": "my.source.wechatantirevoke",
    "name": "防撤回提示",
    "version": "1.1.1",
