@@ -50,12 +50,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.8.0",
+   "version": "0.9.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.8.0：紧凑灵动岛加高一行显示完整歌词，外圈进度/跑马灯和封面取色，长按放大隐藏。",
+   "description": "系统级灵动岛歌词 0.9.0：外圈按播放进度显示，高亮跑马灯只在已播放弧段内；进入当前播放 App 自动隐藏外圈；取色失败时从灵动岛宿主封面图兜底。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.8.0.json",
-   "sha256": "cfa2fbfd051b56b172c705f2d44ea787b9af354b82b7e2c77874c8784056e2b1"
+   "file": "packages/my.source.islandlyrics-0.9.0.json",
+   "sha256": "4adddcae587e1211c092dccf63010eb2d5299e5d398df34a1ba614a11bde36cd"
   },
   {
    "id": "my.source.wechatmsgtime",
