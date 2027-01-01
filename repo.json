@@ -28,13 +28,13 @@
   {
    "id": "my.source.momentsoriginal",
    "name": "朋友圈原图",
-   "version": "1.8",
+   "version": "1.9",
    "author": "QQ127",
    "description": "独立插件：朋友圈发图菜单“从相册选择（原图）”、相册“原图”勾选框，图片/视频都尝试跳过客户端压缩。",
    "section": "Apps",
    "app": "com.tencent.xin",
-   "file": "packages/my.source.momentsoriginal-1.8.json",
-   "sha256": "d70abc4996c3882ec5157637eabfebc19e53ac5342e29944cd6c8d01f4bc16a9",
+   "file": "packages/my.source.momentsoriginal-1.9.json",
+   "sha256": "6b9c9179911ba5e25a455e9d9de9c6689789392e52cbe983230187388cb44d05",
    "icon": "icons/my.source.momentsoriginal.png"
   },
   {
