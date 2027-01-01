@@ -3,6 +3,17 @@
  "description": "我自己的 jinsb 插件源（可以随便改）",
  "packages": [
   {
+   "id": "my.source.wechatantirevoke",
+   "name": "防撤回提示",
+   "version": "1.0.0",
+   "author": "QQ127",
+   "description": "独立插件：对方撤回消息时保留原消息，并在聊天里插入一条灰色提示，格式如“张三 在 14:23:05 撤回了：原消息内容”。",
+   "section": "Apps",
+   "app": "com.tencent.xin",
+   "file": "packages/my.source.wechatantirevoke-1.0.0.json",
+   "sha256": "d24fd0e0b8ad7b1283acc55418b13433aab0209e44849e540679d4c150e6f612"
+  },
+  {
    "id": "my.source.wechathelper",
    "name": "微信助手",
    "version": "3.0",
