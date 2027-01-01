@@ -37,6 +37,17 @@
    "icon": "icons/my.source.hello.png"
   },
   {
+   "id": "my.source.wechatmsgtime",
+   "name": "消息时间",
+   "version": "1.0.0",
+   "author": "QQ127",
+   "description": "在微信聊天中每条消息的头像下方显示发送时间，格式为 HH:MM:SS（时:分:秒）。",
+   "section": "Apps",
+   "app": "com.tencent.xin",
+   "file": "packages/my.source.wechatmsgtime-1.0.0.json",
+   "sha256": "5f01ef64790a47cf84f4d2ac37888b70e6828ba08aa294a9c07f5b5fae36634a"
+  },
+  {
    "id": "my.source.momentsoriginal",
    "name": "朋友圈原图",
    "version": "2.2",
