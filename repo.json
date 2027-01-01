@@ -50,12 +50,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.43.0",
+   "version": "0.44.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.43.0：MediaRemote 歌词同步查询改为 0.5 秒并降低节流，配合 QQ 音乐歌词源 0.6 的 0.25 秒轮询，减少歌词换行延迟。",
+   "description": "系统级灵动岛歌词 0.44.0：默认静音所有诊断日志，只保留异常/失败类日志；需要排查时可在设置打开“调试日志”。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.43.0.json",
-   "sha256": "3c1789d34ccf092b1a787edd6da7167c0b9c3d979d43fad0edb35a10129aa9e9"
+   "file": "packages/my.source.islandlyrics-0.44.0.json",
+   "sha256": "d9357ead5f1013ebf754f1c640c07dbeb3865f26454b3d06c66d208c08b4ed67"
   },
   {
    "id": "my.source.wechatmsgtime",
@@ -105,13 +105,13 @@
   {
    "id": "my.source.qqmusiclyrics",
    "name": "QQ音乐歌词源",
-   "version": "0.6.0",
+   "version": "0.7.0",
    "author": "QQ127",
-   "description": "QQ 音乐歌词源 0.6：歌曲/进度轮询从 1 秒改为 0.25 秒，降低歌词换行延迟；继续通过 Now Playing composer 传给灵动岛。",
+   "description": "QQ 音乐歌词源 0.7：默认静音诊断日志，只保留异常/失败类；需要排查时打开“调试日志”。",
    "section": "灵动岛",
    "app": "com.tencent.QQMusic",
-   "file": "packages/my.source.qqmusiclyrics-0.6.0.json",
-   "sha256": "cff688f47c953ceda3ca79612e964bf0e18c0f40388d6b4f27d190011615fbc4"
+   "file": "packages/my.source.qqmusiclyrics-0.7.0.json",
+   "sha256": "808c700c87aa971ac7d4e94c179e590c307bb6a74a1a4e54c453f0838d6e778c"
   },
   {
    "id": "my.source.wechatswipeback",
