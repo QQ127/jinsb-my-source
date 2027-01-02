@@ -38,12 +38,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.112.0",
+   "version": "0.113.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.112.0：日志确认 MRNowPlayingRequest.localNowPlayingItem 返回 MRContentItem。本版深挖它的 artwork/_artwork/artworks/remoteArtworks 等字段以及嵌套对象 imageData，取到封面就取色。",
+   "description": "系统级灵动岛歌词 0.113.0：彻底移除无效的截图/宿主渲染回退；继续检查 MRContentItem 的 artworkURL、_artworkURLTemplates、artworkIdentifier 等字段，并打印 nowPlayingInfo 的封面/URL 键。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.112.0.json",
-   "sha256": "0229e21d57a580b2d0d9d8d4394101efbcee58fc1c4c36512a2aa23cac7cf89a"
+   "file": "packages/my.source.islandlyrics-0.113.0.json",
+   "sha256": "dcefec9f47d51aced0f2014b97d9d31f9a3bc5198cdf97ffebbd51dee7b8c608"
   },
   {
    "id": "my.source.wechatmsgtime",
