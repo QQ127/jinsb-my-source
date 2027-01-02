@@ -38,12 +38,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.68.0",
+   "version": "0.70.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.68.0：用原始 respondsToSelector/T.m 检查并调用 UIWindow createIOSurfaceFromScreen:，避免高层 can 误判导致绕过系统屏幕表面接口。",
+   "description": "系统级灵动岛歌词 0.70.0：每首歌优先从播放器 NowPlaying/系统当前封面取色（最多重试3次），避免宿主旧封面；取不到再回退宿主封面；屏幕表面/CVPixelBuffer 路径继续保留。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.68.0.json",
-   "sha256": "49698853e1798a7b2b2b6be328018fe169ea83e1c51b86ab86b5ba8ab8aa56b5"
+   "file": "packages/my.source.islandlyrics-0.70.0.json",
+   "sha256": "a2fa0d1461053a72bed5c603721c906caf21e79cd9f36b76d3211868b7942b21"
   },
   {
    "id": "my.source.wechatmsgtime",
