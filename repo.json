@@ -38,12 +38,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.82.0",
+   "version": "0.83.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.82.0：修复当前封面只在最初尝试十次就停止的问题；持续按 3 秒/10 秒间隔重试当前播放器封面和控制器/宿主响应链，仍不截图。",
+   "description": "系统级灵动岛歌词 0.83.0：查找与宿主旧封面同一位置的其他 UIImageView，按 windowLevel/z-order 选最上层当前封面并取色，仍不截图。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.82.0.json",
-   "sha256": "a82cc67a754438f88670615a3d7a4e4b9a396b259320aed678208f3538483c5a"
+   "file": "packages/my.source.islandlyrics-0.83.0.json",
+   "sha256": "34c19708fd7cc6d04144edf217463a8d2cb9d20bd0e46c3f7fd37c4b0a987963"
   },
   {
    "id": "my.source.wechatmsgtime",
