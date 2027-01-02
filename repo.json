@@ -38,12 +38,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.51.0",
+   "version": "0.52.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.51.0：识别系统实际音波容器 _SAUIProvidedViewContainerView（22x22），从右侧容器读取真实音波颜色，不再回退系统白。",
+   "description": "系统级灵动岛歌词 0.52.0：改为对系统音波视图做渲染快照并读取像素主色，不再只猜 tintColor，可识别白色、浅灰和动态彩色音波。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.51.0.json",
-   "sha256": "a2d72f71c56d9ce4c0f2158c9323b2279eef56c989d49c6b8e8adafc18a4ecb9"
+   "file": "packages/my.source.islandlyrics-0.52.0.json",
+   "sha256": "9e46fdd31e74ae71aa6ba832d37d44ba38b22f71ab671683d73633f7a5e22d82"
   },
   {
    "id": "my.source.wechatmsgtime",
