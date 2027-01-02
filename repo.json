@@ -38,12 +38,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.102.0",
+   "version": "0.103.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.102.0：在稳定截图路径上增加两处只读日志（MediaRemote 键名、截图宿主区域颜色），不新增 hook、不调用 getter，用于确认系统截图是否包含灵动岛封面。",
+   "description": "系统级灵动岛歌词 0.103.0：改用播放器交给系统的 NowPlaying 信息字典（SBMediaController / MPUNowPlayingController / MPNowPlayingInfoCenter / MediaRemote）直接读取 artwork 封面并取色；不截图、不 hook getter。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.102.0.json",
-   "sha256": "b9e6a746453f4101eef35044155b7e2d02e3e19059a3e6461d0a51f2f1e6f5fc"
+   "file": "packages/my.source.islandlyrics-0.103.0.json",
+   "sha256": "123e9f80f5a21ea0f6e554188022981e3de4a755dcdcd796fe0721ed96631cc9"
   },
   {
    "id": "my.source.wechatmsgtime",
