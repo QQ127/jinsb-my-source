@@ -38,12 +38,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.53.0",
+   "version": "0.54.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.53.0：音波视图快照失败时，依次截取屏幕/窗口快照并裁出音波区域取像素颜色，读取实际可见颜色。",
+   "description": "系统级灵动岛歌词 0.54.0：改用 SpringBoard 的 CARenderServerRenderDisplay + IOSurface 捕获整屏渲染，再裁出音波区域取真实颜色。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.53.0.json",
-   "sha256": "890844e507ccc7893e48c38cfba96db707c9c565c94245634fc97e288c333b9d"
+   "file": "packages/my.source.islandlyrics-0.54.0.json",
+   "sha256": "91d0ad294a1061fde91a1ef461df026f0880634aa7da09e2991d79be1bc41516"
   },
   {
    "id": "my.source.wechatmsgtime",
