@@ -38,12 +38,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.60.0",
+   "version": "0.61.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.60.0：修复宿主不是 SAUIElementView 时跳过挂载的问题，自动选择紧凑替代宿主，让歌词/外圈颜色设置真正作用到可见层。",
+   "description": "系统级灵动岛歌词 0.61.0：切歌（进度重置、时长/App变化）时清空封面哈希缓存，强制重新取新专辑封面主色；修复新歌继续使用旧封面棕色的缓存问题。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.60.0.json",
-   "sha256": "404be691d96d7fde296c1b9207a70924b7aa322722c50ae28c537ebf15529cca"
+   "file": "packages/my.source.islandlyrics-0.61.0.json",
+   "sha256": "53dec682c8bec141e1a9166e485048c9f37d94c1943bdb0629b8eab2228a90a9"
   },
   {
    "id": "my.source.wechatmsgtime",
