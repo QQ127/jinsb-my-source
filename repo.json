@@ -38,12 +38,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.125.0",
+   "version": "0.126.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.125.0：修复部分歌曲 Artist 只有纯歌手、Title 里才是“歌名 - 歌手”时切歌不搜封面、颜色不变的问题；纯歌手变化、专辑变化或 Title 补到歌名信息时都会触发查找。取色身份按专辑/真实歌手保持稳定，歌词变化不会让下载中的封面作废。正常切歌只查一次；只有首次没取到色时，才在专辑/歌名信息补到后做有限补搜，取到色后不再因歌词改色。仍只用网络封面取色，QQ 优先、网易云兜底，保留 0.02 秒外圈快速隐藏。",
+   "description": "系统级灵动岛歌词 0.126.0：修复收到通知消息后一直卡在消息文字、歌词不刷新的问题。QQ 音乐下不再把动态岛里的通知/系统标签扫描成歌词，也不再把 Artist 字段里的文本当歌词；歌词以系统 Title 字段为主，并在 Title 更新时清除旧的通知文字。保留只从网络专辑封面取色、QQ 优先、切歌后有限补搜和外圈快速隐藏等。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.125.0.json",
-   "sha256": "f35d9a56ead001053931563fc9c13b54115224313aa2ce685654b40819d2b7d7"
+   "file": "packages/my.source.islandlyrics-0.126.0.json",
+   "sha256": "a4a06f9ce448ebcad7bc6db49aa176a1571ce20bd91ff2d7c0e2aba750959014"
   },
   {
    "id": "my.source.wechatmsgtime",
