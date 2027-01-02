@@ -38,12 +38,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.57.0",
+   "version": "0.58.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.57.0：不再定时刷新音波颜色，只在切歌（进度归零、时长/App/封面图或主色变化）时取一次；同一封面图用哈希去重，避免每行歌词重复取专辑色。",
+   "description": "系统级灵动岛歌词 0.58.0：修正音波截图像素坐标（加上窗口原点偏移），切歌时取一次颜色并缓存，专辑封面哈希去重；调试日志输出音波颜色 hex。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.57.0.json",
-   "sha256": "ecf6ec2326c7d1d357d80093e63cc92e8f5a2ca7f87d78491fecec32bf1f0d43"
+   "file": "packages/my.source.islandlyrics-0.58.0.json",
+   "sha256": "7525b7bc4d92c54ad2ef815cb53e41738e49e4f91aea79f9647c420e90af63f0"
   },
   {
    "id": "my.source.wechatmsgtime",
