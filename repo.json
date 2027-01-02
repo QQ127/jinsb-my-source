@@ -38,12 +38,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.127.0",
+   "version": "0.128.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.127.0：稳定性修复。歌词标签不再作为 UILabel 注入系统灵动岛视图层级，改画在我们自己的独立透明窗里，避免触发 SpringBoard 内容视图数量断言导致注销/重启。保留 0.126 的通知不覆盖歌词、系统 Title 歌词、网络封面取色、切歌搜索和外圈快速隐藏。",
+   "description": "系统级灵动岛歌词 0.128.0：修复 0.127 歌词被黑色灵动岛遮住看不见的问题。歌词标签改为挂到系统灵动岛宿主窗口的顶层并提高图层顺序，既不加入系统 contentView 子视图，也能显示在黑色灵动岛上方。保留 0.126 通知不覆盖歌词、系统 Title 歌词、网络封面取色、切歌搜索和外圈快速隐藏。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.127.0.json",
-   "sha256": "84cb99c7a473723a559de007be6bc2012ba79a6f09b0da1bb51ca9960848d8a8"
+   "file": "packages/my.source.islandlyrics-0.128.0.json",
+   "sha256": "bcbe7b51f36efb42f219414e03ca9ca0cfa1a343399a936bff9beb04adc0760f"
   },
   {
    "id": "my.source.wechatmsgtime",
