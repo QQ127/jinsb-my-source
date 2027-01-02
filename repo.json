@@ -38,12 +38,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.126.0",
+   "version": "0.127.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.126.0：修复收到通知消息后一直卡在消息文字、歌词不刷新的问题。QQ 音乐下不再把动态岛里的通知/系统标签扫描成歌词，也不再把 Artist 字段里的文本当歌词；歌词以系统 Title 字段为主，并在 Title 更新时清除旧的通知文字。保留只从网络专辑封面取色、QQ 优先、切歌后有限补搜和外圈快速隐藏等。",
+   "description": "系统级灵动岛歌词 0.127.0：稳定性修复。歌词标签不再作为 UILabel 注入系统灵动岛视图层级，改画在我们自己的独立透明窗里，避免触发 SpringBoard 内容视图数量断言导致注销/重启。保留 0.126 的通知不覆盖歌词、系统 Title 歌词、网络封面取色、切歌搜索和外圈快速隐藏。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.126.0.json",
-   "sha256": "a4a06f9ce448ebcad7bc6db49aa176a1571ce20bd91ff2d7c0e2aba750959014"
+   "file": "packages/my.source.islandlyrics-0.127.0.json",
+   "sha256": "84cb99c7a473723a559de007be6bc2012ba79a6f09b0da1bb51ca9960848d8a8"
   },
   {
    "id": "my.source.wechatmsgtime",
