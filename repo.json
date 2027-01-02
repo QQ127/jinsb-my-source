@@ -38,12 +38,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.96.0",
+   "version": "0.97.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.96.0 紧急回滚：移除 0.95 的 currentNowPlayingArtwork getter hook（导致注入即 SpringBoard 注销），恢复 0.94 的稳定代码路径。",
+   "description": "系统级灵动岛歌词 0.97.0：不 hook getter；通过安全 hook 捕获 SpringBoard 真实 MPUNowPlayingController 实例后，直接调用它的 currentNowPlayingArtwork 获取系统封面并取色。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.96.0.json",
-   "sha256": "7441fc7b82881a71e93e20bec5879bec2f6ae29a4f008a5f2b37df82d8297c30"
+   "file": "packages/my.source.islandlyrics-0.97.0.json",
+   "sha256": "93b73a7c9cbd0c43d11c8989e37f89b5e2e91e8d00bdfc56491a79a31c594768"
   },
   {
    "id": "my.source.wechatmsgtime",
