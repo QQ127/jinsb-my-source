@@ -38,12 +38,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.77.0",
+   "version": "0.78.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.77.0：通过 MPUNowPlayingController 的 currentNowPlayingArtwork 读取当前专辑封面，并开启 shouldUpdateNowPlayingArtwork；颜色仍只跟随专辑，无任何截图路径。",
+   "description": "系统级灵动岛歌词 0.78.0：读取 SBMediaController/_nowPlayingInfo 里的 artworkData 和 MPUNowPlayingController 当前信息，优先用播放器当前封面取专辑色，仍不截图。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.77.0.json",
-   "sha256": "96a95ab052757506846def695167f94d59e79d90d9bb33219aa0e334ca56e615"
+   "file": "packages/my.source.islandlyrics-0.78.0.json",
+   "sha256": "ce24a124d44006c66fe26bdf3dce8ebba4892d9c00efaf9930ed5e40eaff0eba"
   },
   {
    "id": "my.source.wechatmsgtime",
