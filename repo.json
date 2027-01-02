@@ -38,12 +38,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.50.0",
+   "version": "0.51.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.50.0：修复白色/浅灰音波被当成不可用颜色而回退蓝色的问题，音波模式允许白色并恢复右侧容器兜底取色。",
+   "description": "系统级灵动岛歌词 0.51.0：识别系统实际音波容器 _SAUIProvidedViewContainerView（22x22），从右侧容器读取真实音波颜色，不再回退系统白。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.50.0.json",
-   "sha256": "85ed431ce84ad69ecdee2e909856bc27f170365c5475a1131398dcd17a02a552"
+   "file": "packages/my.source.islandlyrics-0.51.0.json",
+   "sha256": "a2d72f71c56d9ce4c0f2158c9323b2279eef56c989d49c6b8e8adafc18a4ecb9"
   },
   {
    "id": "my.source.wechatmsgtime",
