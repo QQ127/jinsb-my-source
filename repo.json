@@ -38,12 +38,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.55.0",
+   "version": "0.56.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.55.0：修复屏幕渲染工具加载：IOSurface/QuartzCore 以 RTLD_GLOBAL 打开，并输出缺少的内部工具或符号名。",
+   "description": "系统级灵动岛歌词 0.56.0：音波取色省电优化：颜色缓存、最多15秒刷新一次、锁屏/熄屏/暂停/不可见时不取色，失败后退避。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.55.0.json",
-   "sha256": "e34826d7ec922e6f5c4132f90aac1302abcae12f31b4ca62d3d6da96f0d67bb0"
+   "file": "packages/my.source.islandlyrics-0.56.0.json",
+   "sha256": "f68f3cd00474f157cc9ce330b5fdbd1c82cbd77382f85175caef3227d74bfb26"
   },
   {
    "id": "my.source.wechatmsgtime",
