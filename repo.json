@@ -38,12 +38,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.92.0",
+   "version": "0.93.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.92.0：按 UIImage orientation 旋转系统截图后再裁左侧专辑封面，避免裁到整屏其他区域；失败日志带图/屏尺寸、方向和候选区域。",
+   "description": "系统级灵动岛歌词 0.93.0：只裁专辑封面附近的小矩形（从紧到宽多候选），彻底移除可能覆盖整屏的旧参考图/缓存矩形；切歌更新并锁定颜色。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.92.0.json",
-   "sha256": "a251a9d3fc2f09199e4d692f443407f14dc3995ac6e9016ea000d3bbaa333a22"
+   "file": "packages/my.source.islandlyrics-0.93.0.json",
+   "sha256": "20c832dc87077990f0d5ea36df0e5ae049492714b0a20fcdfc6c82b5ab62855d"
   },
   {
    "id": "my.source.wechatmsgtime",
