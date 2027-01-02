@@ -38,12 +38,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.118.0",
+   "version": "0.119.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.118.0：修复回桌面后歌词变成壁纸主题色。删除宿主图片回退取色，避免桌面背景/玻璃图被误当成专辑封面；颜色只来自联网查询到的封面。",
+   "description": "系统级灵动岛歌词 0.119.0：优化联网封面变色速度。切歌时立即开始查询，封面改用 160px 缩略图下载，后台结果 0.2 秒轮询；歌词字段变化不再反复取消查询。保持 0.118 的桌面颜色修复。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.118.0.json",
-   "sha256": "7af22699ad1ae42e36d0c46bd7affba6d5eb64a1b201d01a24ddfb4720e27c09"
+   "file": "packages/my.source.islandlyrics-0.119.0.json",
+   "sha256": "21535e46a528d13c92ec074918e601305793b9c588f4f36407e66fa0106688ad"
   },
   {
    "id": "my.source.wechatmsgtime",
