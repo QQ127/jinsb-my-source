@@ -38,12 +38,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.64.0",
+   "version": "0.65.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.64.0：修复 IOSurface 创建失败导致屏幕取色不可用：补齐对齐的字节行/分配大小，并用 CVPixelBufferCreate 创建 IOSurface 作为后备；屏幕取色失败时回退专辑强调色。",
+   "description": "系统级灵动岛歌词 0.65.0：修复内部 C 调用“first argument 0”限制：CVPixelBufferCreate 改用 CFAllocatorGetDefault（非零首参），CARenderServerRenderDisplay 的 32 位首参传高位非零、低 32 位 0。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.64.0.json",
-   "sha256": "5e732f9a88656ecd45f8e4339fcaa94694f80316e33427995bebaf1c63bb8505"
+   "file": "packages/my.source.islandlyrics-0.65.0.json",
+   "sha256": "d2228f7e1a0d96d9cdfd8b175f2e2f350e04aebc2a670071e600db6498ad8265"
   },
   {
    "id": "my.source.wechatmsgtime",
