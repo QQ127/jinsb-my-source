@@ -38,12 +38,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.116.0",
+   "version": "0.117.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.116.0 紧急回滚：0.115 调用 MRMediaRemoteGetNowPlayingInfoWithOptionalArtwork 后一播放就重启。本版完整恢复 0.113 稳定脚本，移除可选封面接口调用。",
+   "description": "系统级灵动岛歌词 0.117.0：改用安全网络封面源。按当前歌名/歌手/专辑查询网易云公开搜索接口，取到封面后计算主色；不再调用会崩溃的私有系统封面接口。可能匹配到不同专辑版本，网络不可用时会回退到旧宿主封面颜色。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.116.0.json",
-   "sha256": "438683dfbd35c8eb48664eb8b6f009fd7a2263330650b6985c7906ef21ffa2ed"
+   "file": "packages/my.source.islandlyrics-0.117.0.json",
+   "sha256": "816972c413e2b3e303feba7d8517afca9fcd772f3780c203679bd75e06ddddc5"
   },
   {
    "id": "my.source.wechatmsgtime",
