@@ -38,12 +38,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.109.0",
+   "version": "0.110.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.109.0：确认 MRMediaRemoteGetNowPlayingArtwork 符号存在。本版只读打印该函数前 96 字节和 T.block 支持的回调模式，用来确定回调签名后再调用；不执行该函数。",
+   "description": "系统级灵动岛歌词 0.110.0：移除 0.109 中导致注入重启的 T.block 编码探测；只保留一次只读指令拷贝（且对函数地址做 PAC 高位清理），输出前 96 字节供确定签名。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.109.0.json",
-   "sha256": "605b342fefbc8e4e3f617d22ba5cc9b1c4e23489164727d674840513f24641e1"
+   "file": "packages/my.source.islandlyrics-0.110.0.json",
+   "sha256": "8ab55d93d7de57d2e25efe75e628a06089dc64330ace2fb32fdca2095ddb68e0"
   },
   {
    "id": "my.source.wechatmsgtime",
