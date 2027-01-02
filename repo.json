@@ -38,12 +38,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.128.0",
+   "version": "0.129.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.128.0：修复 0.127 歌词被黑色灵动岛遮住看不见的问题。歌词标签改为挂到系统灵动岛宿主窗口的顶层并提高图层顺序，既不加入系统 contentView 子视图，也能显示在黑色灵动岛上方。保留 0.126 通知不覆盖歌词、系统 Title 歌词、网络封面取色、切歌搜索和外圈快速隐藏。",
+   "description": "系统级灵动岛歌词 0.129.0：新增歌词字体大小调节（默认 11pt，可在插件设置里改），长歌词会自动缩小整行收进灵动岛内并保持居中，不再溢出两边。保留 0.128 歌词挂宿主窗口顶层、通知不覆盖歌词、系统 Title 歌词、网络封面取色、切歌搜索和外圈快速隐藏。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.128.0.json",
-   "sha256": "bcbe7b51f36efb42f219414e03ca9ca0cfa1a343399a936bff9beb04adc0760f"
+   "file": "packages/my.source.islandlyrics-0.129.0.json",
+   "sha256": "4702505c20657dfd94e8c613b2583e2dcad17301175dfd4b86a82f7963e05533"
   },
   {
    "id": "my.source.wechatmsgtime",
