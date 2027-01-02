@@ -38,12 +38,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.103.0",
+   "version": "0.104.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.103.0：改用播放器交给系统的 NowPlaying 信息字典（SBMediaController / MPUNowPlayingController / MPNowPlayingInfoCenter / MediaRemote）直接读取 artwork 封面并取色；不截图、不 hook getter。",
+   "description": "系统级灵动岛歌词 0.104.0：修复注入重启真正原因——脚本超过 192KB 注入上限。删除未使用函数后脚本约 182KB；保留从 NowPlaying 信息字典读取 artwork 的本地封面来源。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.103.0.json",
-   "sha256": "123e9f80f5a21ea0f6e554188022981e3de4a755dcdcd796fe0721ed96631cc9"
+   "file": "packages/my.source.islandlyrics-0.104.0.json",
+   "sha256": "d32e98bf811d461e91717cc44751f79bc3b69e55ff1030fc579191a360f2f5a2"
   },
   {
    "id": "my.source.wechatmsgtime",
