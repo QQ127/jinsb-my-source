@@ -38,12 +38,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.117.0",
+   "version": "0.118.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.117.0：改用安全网络封面源。按当前歌名/歌手/专辑查询网易云公开搜索接口，取到封面后计算主色；不再调用会崩溃的私有系统封面接口。可能匹配到不同专辑版本，网络不可用时会回退到旧宿主封面颜色。",
+   "description": "系统级灵动岛歌词 0.118.0：修复回桌面后歌词变成壁纸主题色。删除宿主图片回退取色，避免桌面背景/玻璃图被误当成专辑封面；颜色只来自联网查询到的封面。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.117.0.json",
-   "sha256": "816972c413e2b3e303feba7d8517afca9fcd772f3780c203679bd75e06ddddc5"
+   "file": "packages/my.source.islandlyrics-0.118.0.json",
+   "sha256": "7af22699ad1ae42e36d0c46bd7affba6d5eb64a1b201d01a24ddfb4720e27c09"
   },
   {
    "id": "my.source.wechatmsgtime",
