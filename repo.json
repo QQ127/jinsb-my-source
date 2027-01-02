@@ -38,12 +38,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.84.0",
+   "version": "0.85.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.84.0：系统接口和同位置 UIImageView 都只返回旧封面时，直接读取 22x22 系统音波视图上已经应用的 tint/图层颜色（无需截图）。",
+   "description": "系统级灵动岛歌词 0.85.0：移除始终为 #0088ff 的音波视图 tint 优先级；切歌时清空封面/同位置封面缓存，强制重新选当前专辑封面颜色。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.84.0.json",
-   "sha256": "88c5ac4b38926e72c4f67603353ea42dc2202c49bf5105fa4b5eb0f321347f23"
+   "file": "packages/my.source.islandlyrics-0.85.0.json",
+   "sha256": "7849df0fa5d1896a48803888b6a0bbcc7d0339a08f243eafaf3385fab7fcc1cc"
   },
   {
    "id": "my.source.wechatmsgtime",
