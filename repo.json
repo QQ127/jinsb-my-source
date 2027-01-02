@@ -38,12 +38,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.101.0",
+   "version": "0.102.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.101.0：完全恢复此前可用的 0.98 稳定脚本（删除残留诊断函数和无用状态），仅版本号变化；不加新 hook、不调用 getter。",
+   "description": "系统级灵动岛歌词 0.102.0：在稳定截图路径上增加两处只读日志（MediaRemote 键名、截图宿主区域颜色），不新增 hook、不调用 getter，用于确认系统截图是否包含灵动岛封面。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.101.0.json",
-   "sha256": "12bedfd41f2144fe67cbadc2e9fced9a1f93a3b36081cccd2c22faceb461ff6a"
+   "file": "packages/my.source.islandlyrics-0.102.0.json",
+   "sha256": "b9e6a746453f4101eef35044155b7e2d02e3e19059a3e6461d0a51f2f1e6f5fc"
   },
   {
    "id": "my.source.wechatmsgtime",
