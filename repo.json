@@ -38,12 +38,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.66.0",
+   "version": "0.67.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.66.0：优先调用 SpringBoard 的 UIWindow createIOSurfaceFromScreen: 直接拿已渲染屏幕表面，绕开 IOSurfaceCreate 失败；CVPixelBuffer 地址转换也改为兼容 Pointer/BigInt。",
+   "description": "系统级灵动岛歌词 0.67.0：修复内部 C 调用参数类型：T.C 的数字参数必须为 BigInt，否则报 Invalid argument type in ToBigInt；已把 dlopen/CVPixelBufferCreate/CARenderServerRenderDisplay 的全部数字参数改为 BigInt。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.66.0.json",
-   "sha256": "def6360762e3e8fb0a41858b13f5ab66d733625e25d8b56b918865e0e57012fb"
+   "file": "packages/my.source.islandlyrics-0.67.0.json",
+   "sha256": "8bb5420452b8d9fd12a181b5a66b750ba361a7816171afcf7ae762b281a7f42c"
   },
   {
    "id": "my.source.wechatmsgtime",
