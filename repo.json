@@ -38,12 +38,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.65.0",
+   "version": "0.66.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.65.0：修复内部 C 调用“first argument 0”限制：CVPixelBufferCreate 改用 CFAllocatorGetDefault（非零首参），CARenderServerRenderDisplay 的 32 位首参传高位非零、低 32 位 0。",
+   "description": "系统级灵动岛歌词 0.66.0：优先调用 SpringBoard 的 UIWindow createIOSurfaceFromScreen: 直接拿已渲染屏幕表面，绕开 IOSurfaceCreate 失败；CVPixelBuffer 地址转换也改为兼容 Pointer/BigInt。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.65.0.json",
-   "sha256": "d2228f7e1a0d96d9cdfd8b175f2e2f350e04aebc2a670071e600db6498ad8265"
+   "file": "packages/my.source.islandlyrics-0.66.0.json",
+   "sha256": "def6360762e3e8fb0a41858b13f5ab66d733625e25d8b56b918865e0e57012fb"
   },
   {
    "id": "my.source.wechatmsgtime",
