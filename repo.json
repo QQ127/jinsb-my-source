@@ -38,12 +38,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.72.0",
+   "version": "0.73.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.72.0：用运行时真实的 kCVPixelBufferIOSurfacePropertiesKey 和 CFDictionaryCreate 构造 IOSurface 属性，修复 CVPixelBuffer 无 IOSurface；封面选择继续按可见层级，日志带图片 hash。",
+   "description": "系统级灵动岛歌词 0.73.0 紧急稳定版：禁用切歌时触发的低层屏幕取色（CVPixelBuffer/CFDictionary/CARenderServer/UIWindow 截图）和全局窗口/子视图层级扫描，恢复轻量封面取色，避免播放或切歌时 SpringBoard 注销。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.72.0.json",
-   "sha256": "f4d962c93a55b620a43d31fa38e5fcfa810a09c57ad1d79294910cb2fd1ab03e"
+   "file": "packages/my.source.islandlyrics-0.73.0.json",
+   "sha256": "436707008fe4910cddd9ee0f8f6ee13422a1cbd841f107f7430bc40d2fffea03"
   },
   {
    "id": "my.source.wechatmsgtime",
