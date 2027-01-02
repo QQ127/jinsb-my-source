@@ -38,12 +38,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.47.0",
+   "version": "0.48.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.47.0：优化专辑取色重试与换歌识别；歌词颜色和外圈颜色新增“跟随音波颜色”。",
+   "description": "系统级灵动岛歌词 0.48.0：修复“跟随音波颜色”把系统动态颜色直接交给外圈 setStrokeColor 导致的崩溃，改为先转成安全 sRGB 颜色。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.47.0.json",
-   "sha256": "9583ee8ee066f4efcda98736ed02f13632924d5cfe03d082a4ef7fa9ff544d6f"
+   "file": "packages/my.source.islandlyrics-0.48.0.json",
+   "sha256": "c5b9989ef77826aee16a0a7a7500da15d4d11dbab40b5e4d2bc4dcc928bdff81"
   },
   {
    "id": "my.source.wechatmsgtime",
