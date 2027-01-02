@@ -38,12 +38,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.120.0",
+   "version": "0.121.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.120.0：歌词改用网易云带时间戳 LRC，按播放时间每 0.1 秒本地同步，绕开 QQ 音乐系统字段上报延迟；切歌只搜索一次，失败不反复重搜。保留 0.118 桌面颜色修复和 0.119 封面提速。",
+   "description": "系统级灵动岛歌词 0.121.0：歌词恢复使用系统/QQ音乐字段，不再联网抓歌词；专辑封面优先搜索 QQ 音乐（专辑搜索、歌曲详情），QQ 查不到才用网易云兜底；封面取色改为按面积取主色，不再偏向局部高饱和色，更贴近整张专辑。保留桌面颜色修复和切歌加速。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.120.0.json",
-   "sha256": "f445373bc3e25108987a5e4c8974a0634b67404d8119fdd635702acc6fb1160e"
+   "file": "packages/my.source.islandlyrics-0.121.0.json",
+   "sha256": "0441b64215bf2aa5ab22c90d965db07f2abbff51fed232ab99a2403f34e67e6d"
   },
   {
    "id": "my.source.wechatmsgtime",
