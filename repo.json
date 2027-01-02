@@ -38,12 +38,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.105.0",
+   "version": "0.106.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.105.0：脚本约 185KB（低于 192KB 注入上限）；保留 NowPlaying 信息字典封面来源，并重新启用轻量控制器捕获后直接读取 currentNowPlayingArtwork。",
+   "description": "系统级灵动岛歌词 0.106.0：每 8 秒打印一次直读状态（捕获/ hook/实例/可用 getter），确认为什么 currentNowPlayingArtwork 没有取到封面；脚本约 186KB，仍低于 192KB 上限。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.105.0.json",
-   "sha256": "97fcde174133cb7c08151b0f319cc0f67ddda5aa166849ca5a9bd2183cc94a7a"
+   "file": "packages/my.source.islandlyrics-0.106.0.json",
+   "sha256": "0127ee60d5cda8039967720eefc9371cdf46f5cf08a26ff2ec295a8aadfc0897"
   },
   {
    "id": "my.source.wechatmsgtime",
