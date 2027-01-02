@@ -38,12 +38,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.114.0",
+   "version": "0.115.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.114.0：调用系统 MRMediaRemoteGetNowPlayingInfoWithOptionalArtwork，在兼容 block/可选参数位置的情况下尝试拿到含封面数据的播放信息。",
+   "description": "系统级灵动岛歌词 0.115.0：0.114 异常提示该接口第一参数应为 MROrigin。本版先调用 MRMediaRemoteGetLocalOrigin 获取本地 MROrigin，再用 (origin, queue, block, block) 兼容调用。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.114.0.json",
-   "sha256": "f9a3537b5b3978ce1c9ed9a167c88c323524ba30a8283aff63eef207e0cfa6c7"
+   "file": "packages/my.source.islandlyrics-0.115.0.json",
+   "sha256": "24582840e4faee60e83aaf0b4ff4f644db211d9b9528269769ed7a59545b1dd4"
   },
   {
    "id": "my.source.wechatmsgtime",
