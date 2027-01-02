@@ -38,12 +38,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.99.0",
+   "version": "0.100.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.99.0：只增加一次性只读诊断，不改颜色行为、不加新 hook；输出灵动岛视图树、图层内容、封面候选颜色、窗口/响应链和 NowPlaying 类方法可用性，用于定位系统当前专辑封面的来源。",
+   "description": "系统级灵动岛歌词 0.100.0 紧急回滚：0.99 的只读诊断扫描在注入后触发 SpringBoard 重启；本版移除诊断执行入口，恢复 0.98 的稳定路径。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.99.0.json",
-   "sha256": "ba5469cd46f3297f22d43043fb5f5e2b18353a3c0433ec64b72132bd638714c4"
+   "file": "packages/my.source.islandlyrics-0.100.0.json",
+   "sha256": "b7f4ee047e9666b3d7a6d0a0af7694cadaf3126aae0227e47f5a054b9a2a7e22"
   },
   {
    "id": "my.source.wechatmsgtime",
