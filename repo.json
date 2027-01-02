@@ -38,12 +38,12 @@
   {
    "id": "my.source.islandlyrics",
    "name": "灵动岛歌词",
-   "version": "0.100.0",
+   "version": "0.101.0",
    "author": "QQ127",
-   "description": "系统级灵动岛歌词 0.100.0 紧急回滚：0.99 的只读诊断扫描在注入后触发 SpringBoard 重启；本版移除诊断执行入口，恢复 0.98 的稳定路径。",
+   "description": "系统级灵动岛歌词 0.101.0：完全恢复此前可用的 0.98 稳定脚本（删除残留诊断函数和无用状态），仅版本号变化；不加新 hook、不调用 getter。",
    "section": "灵动岛",
-   "file": "packages/my.source.islandlyrics-0.100.0.json",
-   "sha256": "b7f4ee047e9666b3d7a6d0a0af7694cadaf3126aae0227e47f5a054b9a2a7e22"
+   "file": "packages/my.source.islandlyrics-0.101.0.json",
+   "sha256": "12bedfd41f2144fe67cbadc2e9fced9a1f93a3b36081cccd2c22faceb461ff6a"
   },
   {
    "id": "my.source.wechatmsgtime",
